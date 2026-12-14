@@ -1,0 +1,219 @@
+pista,numero,pilota,stint,mescola,giro_inizio,giro_fine,eta_gomma_inizio
+Monaco,12,Kimi Antonelli,1,Medium,1,36,0
+Monaco,12,Kimi Antonelli,2,Hard,37,60,0
+Monaco,12,Kimi Antonelli,3,Soft,61,65,4
+Monaco,12,Kimi Antonelli,4,Soft,66,67,9
+Monaco,12,Kimi Antonelli,5,Soft,68,78,4
+Monaco,44,Lewis Hamilton,1,Medium,1,27,0
+Monaco,44,Lewis Hamilton,2,Hard,28,59,0
+Monaco,44,Lewis Hamilton,3,Soft,60,60,4
+Monaco,44,Lewis Hamilton,4,Soft,61,65,5
+Monaco,44,Lewis Hamilton,5,Soft,66,67,10
+Monaco,44,Lewis Hamilton,6,Soft,68,78,4
+Monaco,6,Isack Hadjar,1,Medium,1,31,0
+Monaco,6,Isack Hadjar,2,Hard,32,59,0
+Monaco,6,Isack Hadjar,3,Hard,60,65,28
+Monaco,6,Isack Hadjar,4,Hard,66,67,34
+Monaco,6,Isack Hadjar,5,Soft,68,78,4
+Monaco,81,Oscar Piastri,1,Medium,1,47,0
+Monaco,81,Oscar Piastri,2,Hard,48,58,0
+Monaco,81,Oscar Piastri,3,Soft,59,59,4
+Monaco,81,Oscar Piastri,4,Soft,60,65,5
+Monaco,81,Oscar Piastri,5,Soft,66,67,11
+Monaco,81,Oscar Piastri,6,Soft,68,78,4
+Monaco,30,Liam Lawson,1,Medium,1,43,0
+Monaco,30,Liam Lawson,2,Soft,44,59,4
+Monaco,30,Liam Lawson,3,Soft,60,65,20
+Monaco,30,Liam Lawson,4,Soft,66,67,6
+Monaco,30,Liam Lawson,5,Soft,68,78,6
+Monaco,41,Arvid Lindblad,1,Medium,1,58,0
+Monaco,41,Arvid Lindblad,2,Medium,59,64,59
+Monaco,41,Arvid Lindblad,3,Medium,65,66,65
+Monaco,41,Arvid Lindblad,4,Soft,67,67,0
+Monaco,41,Arvid Lindblad,5,Soft,68,78,0
+Monaco,10,Pierre Gasly,1,Medium,1,44,0
+Monaco,10,Pierre Gasly,2,Hard,45,59,0
+Monaco,10,Pierre Gasly,3,Hard,60,65,15
+Monaco,10,Pierre Gasly,4,Hard,66,67,21
+Monaco,10,Pierre Gasly,5,Soft,68,78,4
+Monaco,23,Alexander Albon,1,Medium,1,42,0
+Monaco,23,Alexander Albon,2,Soft,43,58,0
+Monaco,23,Alexander Albon,3,Soft,59,64,16
+Monaco,23,Alexander Albon,4,Soft,65,66,22
+Monaco,23,Alexander Albon,5,Soft,67,67,6
+Monaco,23,Alexander Albon,6,Soft,68,78,6
+Monaco,31,Esteban Ocon,1,Medium,1,8,0
+Monaco,31,Esteban Ocon,2,Hard,9,58,0
+Monaco,31,Esteban Ocon,3,Hard,59,64,50
+Monaco,31,Esteban Ocon,4,Hard,65,66,56
+Monaco,31,Esteban Ocon,5,Soft,67,67,0
+Monaco,31,Esteban Ocon,6,Soft,68,78,1
+Monaco,14,Fernando Alonso,1,Medium,1,2,0
+Monaco,14,Fernando Alonso,2,Soft,3,57,0
+Monaco,14,Fernando Alonso,3,Soft,58,58,0
+Monaco,14,Fernando Alonso,4,Soft,59,64,1
+Monaco,14,Fernando Alonso,5,Soft,65,66,7
+Monaco,14,Fernando Alonso,6,Soft,67,67,8
+Monaco,14,Fernando Alonso,7,Soft,68,78,8
+Monaco,5,Gabriel Bortoleto,1,Soft,1,0,0
+Monaco,5,Gabriel Bortoleto,2,Hard,1,42,0
+Monaco,5,Gabriel Bortoleto,3,Medium,43,57,0
+Monaco,5,Gabriel Bortoleto,4,Medium,58,58,15
+Monaco,5,Gabriel Bortoleto,5,Soft,59,64,0
+Monaco,5,Gabriel Bortoleto,6,Soft,65,66,6
+Monaco,5,Gabriel Bortoleto,7,Soft,67,67,0
+Monaco,5,Gabriel Bortoleto,8,Soft,68,78,1
+Monaco,63,George Russell,1,Medium,1,30,0
+Monaco,63,George Russell,2,Hard,31,59,0
+Monaco,63,George Russell,3,Soft,60,65,4
+Monaco,63,George Russell,4,Soft,66,67,10
+Monaco,63,George Russell,5,Soft,68,71,4
+Monaco,63,George Russell,6,Soft,72,78,8
+Monaco,27,Nico Hülkenberg,1,Medium,1,11,0
+Monaco,27,Nico Hülkenberg,2,Hard,12,57,0
+Monaco,27,Nico Hülkenberg,3,Hard,58,58,46
+Monaco,27,Nico Hülkenberg,4,Hard,59,64,47
+Monaco,27,Nico Hülkenberg,5,Hard,65,66,53
+Monaco,27,Nico Hülkenberg,6,Soft,67,67,0
+Monaco,27,Nico Hülkenberg,7,Soft,68,78,1
+Monaco,43,Franco Colapinto,1,Medium,1,34,0
+Monaco,43,Franco Colapinto,2,Hard,35,58,0
+Monaco,43,Franco Colapinto,3,Hard,59,64,24
+Monaco,43,Franco Colapinto,4,Hard,65,66,30
+Monaco,43,Franco Colapinto,5,Soft,67,67,0
+Monaco,43,Franco Colapinto,6,Soft,68,78,0
+Monaco,11,Sergio Pérez,1,Soft,1,3,0
+Monaco,11,Sergio Pérez,2,Medium,4,8,0
+Monaco,11,Sergio Pérez,3,Medium,9,58,5
+Monaco,11,Sergio Pérez,4,Soft,59,64,0
+Monaco,11,Sergio Pérez,5,Soft,65,66,6
+Monaco,11,Sergio Pérez,6,Soft,67,67,6
+Monaco,11,Sergio Pérez,7,Soft,68,78,0
+Monaco,55,Carlos Sainz Jr.,1,Medium,1,51,0
+Monaco,55,Carlos Sainz Jr.,2,Soft,52,58,0
+Monaco,55,Carlos Sainz Jr.,3,Soft,59,64,7
+Monaco,55,Carlos Sainz Jr.,4,Soft,65,66,13
+Monaco,55,Carlos Sainz Jr.,5,Soft,67,67,4
+Monaco,55,Carlos Sainz Jr.,6,Soft,68,70,4
+Monaco,16,Charles Leclerc,1,Medium,1,34,0
+Monaco,16,Charles Leclerc,2,Hard,35,59,0
+Monaco,16,Charles Leclerc,3,Soft,60,60,4
+Monaco,16,Charles Leclerc,4,Soft,61,64,5
+Monaco,18,Lance Stroll,1,Medium,1,3,0
+Monaco,18,Lance Stroll,2,Soft,4,56,0
+Monaco,1,Lando Norris,1,Medium,1,43,0
+Monaco,87,Oliver Bearman,1,Medium,1,0,0
+Monaco,87,Oliver Bearman,2,Hard,1,27,0
+Monaco,77,Valtteri Bottas,1,Soft,1,0,0
+Monaco,77,Valtteri Bottas,2,Medium,1,15,0
+Monaco,3,Max Verstappen,1,Medium,1,1,0
+Monza,12,Kimi Antonelli,1,Hard,1,3,0
+Monza,12,Kimi Antonelli,2,Medium,4,28,0
+Monza,12,Kimi Antonelli,3,Medium,29,53,0
+Monza,63,George Russell,1,Medium,1,3,0
+Monza,63,George Russell,2,Hard,4,53,0
+Monza,3,Max Verstappen,1,Soft,1,3,0
+Monza,3,Max Verstappen,2,Medium,4,28,0
+Monza,3,Max Verstappen,3,Hard,29,53,0
+Monza,1,Lando Norris,1,Medium,1,3,0
+Monza,1,Lando Norris,2,Hard,4,53,0
+Monza,81,Oscar Piastri,1,Medium,1,3,0
+Monza,81,Oscar Piastri,2,Hard,4,53,0
+Monza,44,Lewis Hamilton,1,Soft,1,3,0
+Monza,44,Lewis Hamilton,2,Medium,4,53,0
+Monza,10,Pierre Gasly,1,Medium,1,3,0
+Monza,10,Pierre Gasly,2,Hard,4,53,0
+Monza,41,Arvid Lindblad,1,Medium,1,3,0
+Monza,41,Arvid Lindblad,2,Hard,4,53,0
+Monza,43,Franco Colapinto,1,Medium,1,3,0
+Monza,43,Franco Colapinto,2,Hard,4,53,0
+Monza,22,Yuki Tsunoda,1,Hard,1,3,0
+Monza,22,Yuki Tsunoda,2,Medium,4,53,0
+Monza,5,Gabriel Bortoleto,1,Soft,1,3,0
+Monza,5,Gabriel Bortoleto,2,Medium,4,53,0
+Monza,27,Nico Hülkenberg,1,Medium,1,3,0
+Monza,27,Nico Hülkenberg,2,Hard,4,27,0
+Monza,27,Nico Hülkenberg,3,Medium,28,53,3
+Monza,55,Carlos Sainz Jr.,1,Soft,1,3,0
+Monza,55,Carlos Sainz Jr.,2,Hard,4,27,0
+Monza,55,Carlos Sainz Jr.,3,Medium,28,53,0
+Monza,30,Liam Lawson,1,Medium,1,3,0
+Monza,30,Liam Lawson,2,Hard,4,12,0
+Monza,30,Liam Lawson,3,Medium,13,53,3
+Monza,87,Oliver Bearman,1,Soft,1,3,0
+Monza,87,Oliver Bearman,2,Hard,4,53,0
+Monza,31,Esteban Ocon,1,Soft,1,3,0
+Monza,31,Esteban Ocon,2,Hard,4,27,0
+Monza,31,Esteban Ocon,3,Medium,28,52,0
+Monza,23,Alexander Albon,1,Medium,1,3,0
+Monza,23,Alexander Albon,2,Hard,4,46,0
+Monza,23,Alexander Albon,3,Soft,47,52,0
+Monza,11,Sergio Pérez,1,Soft,1,3,0
+Monza,11,Sergio Pérez,2,Soft,4,27,0
+Monza,11,Sergio Pérez,3,Medium,28,52,0
+Monza,77,Valtteri Bottas,1,Soft,1,3,0
+Monza,77,Valtteri Bottas,2,Medium,4,27,0
+Monza,77,Valtteri Bottas,3,Soft,28,51,0
+Monza,18,Lance Stroll,1,Soft,1,3,0
+Monza,18,Lance Stroll,2,Hard,4,26,0
+Monza,14,Fernando Alonso,1,Hard,1,3,0
+Monza,14,Fernando Alonso,2,Soft,4,23,0
+Monza,16,Charles Leclerc,1,Soft,1,1,0
+Abu Dhabi,3,Max Verstappen,1,Soft,1,14,3
+Abu Dhabi,3,Max Verstappen,2,Medium,15,34,0
+Abu Dhabi,3,Max Verstappen,3,Soft,35,58,0
+Abu Dhabi,81,Oscar Piastri,1,Soft,1,34,2
+Abu Dhabi,81,Oscar Piastri,2,Medium,35,58,0
+Abu Dhabi,12,Kimi Antonelli,1,Soft,1,15,3
+Abu Dhabi,12,Kimi Antonelli,2,Medium,16,31,0
+Abu Dhabi,12,Kimi Antonelli,3,Soft,32,58,3
+Abu Dhabi,63,George Russell,1,Soft,1,19,3
+Abu Dhabi,63,George Russell,2,Medium,20,32,0
+Abu Dhabi,63,George Russell,3,Soft,33,58,3
+Abu Dhabi,1,Lando Norris,1,Soft,1,31,3
+Abu Dhabi,1,Lando Norris,2,Medium,32,58,0
+Abu Dhabi,44,Lewis Hamilton,1,Soft,1,16,0
+Abu Dhabi,44,Lewis Hamilton,2,Medium,17,36,0
+Abu Dhabi,44,Lewis Hamilton,3,Soft,37,58,3
+Abu Dhabi,16,Charles Leclerc,1,Soft,1,21,0
+Abu Dhabi,16,Charles Leclerc,2,Medium,22,38,0
+Abu Dhabi,16,Charles Leclerc,3,Soft,39,58,3
+Abu Dhabi,6,Isack Hadjar,1,Soft,1,15,0
+Abu Dhabi,6,Isack Hadjar,2,Medium,16,35,0
+Abu Dhabi,6,Isack Hadjar,3,Soft,36,58,3
+Abu Dhabi,10,Pierre Gasly,1,Soft,1,16,0
+Abu Dhabi,10,Pierre Gasly,2,Medium,17,58,0
+Abu Dhabi,87,Oliver Bearman,1,Soft,1,21,0
+Abu Dhabi,87,Oliver Bearman,2,Medium,22,38,0
+Abu Dhabi,87,Oliver Bearman,3,Soft,39,58,0
+Abu Dhabi,43,Franco Colapinto,1,Medium,1,14,0
+Abu Dhabi,43,Franco Colapinto,2,Hard,15,34,0
+Abu Dhabi,43,Franco Colapinto,3,Soft,35,58,0
+Abu Dhabi,27,Nico Hülkenberg,1,Soft,1,20,0
+Abu Dhabi,27,Nico Hülkenberg,2,Medium,21,38,0
+Abu Dhabi,27,Nico Hülkenberg,3,Soft,39,58,3
+Abu Dhabi,30,Liam Lawson,1,Soft,1,1,0
+Abu Dhabi,30,Liam Lawson,2,Medium,2,58,0
+Abu Dhabi,55,Carlos Sainz Jr.,1,Soft,1,18,0
+Abu Dhabi,55,Carlos Sainz Jr.,2,Medium,19,34,0
+Abu Dhabi,55,Carlos Sainz Jr.,3,Soft,35,57,0
+Abu Dhabi,51,Rafael Câmara,1,Soft,1,24,0
+Abu Dhabi,51,Rafael Câmara,2,Medium,25,41,0
+Abu Dhabi,51,Rafael Câmara,3,Soft,42,57,0
+Abu Dhabi,14,Fernando Alonso,1,Soft,1,15,0
+Abu Dhabi,14,Fernando Alonso,2,Medium,16,37,0
+Abu Dhabi,14,Fernando Alonso,3,Soft,38,57,0
+Abu Dhabi,23,Alexander Albon,1,Medium,1,15,0
+Abu Dhabi,23,Alexander Albon,2,Soft,16,42,0
+Abu Dhabi,23,Alexander Albon,3,Soft,43,57,0
+Abu Dhabi,18,Lance Stroll,1,Soft,1,23,0
+Abu Dhabi,18,Lance Stroll,2,Medium,24,36,0
+Abu Dhabi,18,Lance Stroll,3,Soft,37,57,0
+Abu Dhabi,11,Sergio Pérez,1,Medium,1,16,0
+Abu Dhabi,11,Sergio Pérez,2,Soft,17,37,0
+Abu Dhabi,11,Sergio Pérez,3,Soft,38,56,0
+Abu Dhabi,5,Gabriel Bortoleto,1,Soft,1,15,0
+Abu Dhabi,5,Gabriel Bortoleto,2,Medium,16,30,0
+Abu Dhabi,5,Gabriel Bortoleto,3,Soft,31,36,0
+Abu Dhabi,77,Valtteri Bottas,1,Medium,1,23,0
+Abu Dhabi,41,Arvid Lindblad,1,Soft,1,1,0

@@ -1,0 +1,67 @@
+pista,data,numero,pilota,squadra,posizione_partenza,arrivo,giri_completati,giro_piu_veloce_s,velocita_media_giro_piu_veloce_kmh,cambi_gomme,strategia_mescole
+Monaco,2026-06-07,12,Kimi Antonelli,Mercedes,1,1,78,73.481,163.49,3,M-H-S-S-S
+Monaco,2026-06-07,44,Lewis Hamilton,Ferrari,3,2,78,74.643,160.94,3,M-H-S-S-S-S
+Monaco,2026-06-07,6,Isack Hadjar,Red Bull,5,3,78,75.669,158.76,2,M-H-H-H-S
+Monaco,2026-06-07,81,Oscar Piastri,McLaren,7,4,78,75.816,158.45,3,M-H-S-S-S-S
+Monaco,2026-06-07,30,Liam Lawson,Racing Bulls,10,5,78,75.754,158.58,3,M-S-S-S-S
+Monaco,2026-06-07,41,Arvid Lindblad,Racing Bulls,15,6,78,75.908,158.26,2,M-M-M-S-S
+Monaco,2026-06-07,10,Pierre Gasly,Alpine,9,7,78,75.497,159.12,2,M-H-H-H-S
+Monaco,2026-06-07,23,Alexander Albon,Williams,11,8,78,76.393,157.26,2,M-S-S-S-S-S
+Monaco,2026-06-07,31,Esteban Ocon,Haas,17,9,78,76.914,156.19,2,M-H-H-H-S-S
+Monaco,2026-06-07,14,Fernando Alonso,Aston Martin,21,10,78,77.12,155.77,2,M-S-S-S-S-S-S
+Monaco,2026-06-07,5,Gabriel Bortoleto,Audi,pit lane,11,78,76.803,156.42,4,S-H-M-M-S-S-S-S
+Monaco,2026-06-07,63,George Russell,Mercedes,6,12,78,75.773,158.54,3,M-H-S-S-S-S
+Monaco,2026-06-07,27,Nico Hülkenberg,Audi,13,13,78,76.332,157.38,2,M-H-H-H-H-S-S
+Monaco,2026-06-07,43,Franco Colapinto,Alpine,14,14,78,76.316,157.41,3,M-H-H-H-S-S
+Monaco,2026-06-07,11,Sergio Pérez,Cadillac,18,15,78,76.891,156.24,4,S-M-M-S-S-S-S
+Monaco,2026-06-07,55,Carlos Sainz Jr.,Williams,12,16,70,78.022,153.97,2,M-S-S-S-S-S
+Monaco,2026-06-07,16,Charles Leclerc,Ferrari,4,ritirato (Accident),64,75.964,158.14,2,M-H-S-S
+Monaco,2026-06-07,18,Lance Stroll,Aston Martin,22,ritirato (Accident),56,78.845,152.36,1,M-S
+Monaco,2026-06-07,1,Lando Norris,McLaren,8,ritirato (Battery),43,77.67,154.67,0,M
+Monaco,2026-06-07,87,Oliver Bearman,Haas,19,ritirato (Brakes),27,78.475,153.08,1,M-H
+Monaco,2026-06-07,77,Valtteri Bottas,Cadillac,20,ritirato (Brakes),15,80.494,149.24,1,S-M
+Monaco,2026-06-07,3,Max Verstappen,Red Bull,2,ritirato (Engine),0,,,0,M
+Monza,2026-09-06,12,Kimi Antonelli,Mercedes,19,1,53,83.504,249.75,2,H-M-M
+Monza,2026-09-06,63,George Russell,Mercedes,2,2,53,84.39,247.12,1,M-H
+Monza,2026-09-06,3,Max Verstappen,Red Bull,5,3,53,84.242,247.56,2,S-M-H
+Monza,2026-09-06,1,Lando Norris,McLaren,8,4,53,84.864,245.74,1,M-H
+Monza,2026-09-06,81,Oscar Piastri,McLaren,6,5,53,85.125,244.99,1,M-H
+Monza,2026-09-06,44,Lewis Hamilton,Ferrari,4,6,53,85.3,244.49,1,S-M
+Monza,2026-09-06,10,Pierre Gasly,Alpine,1,7,53,84.927,245.56,1,M-H
+Monza,2026-09-06,41,Arvid Lindblad,Racing Bulls,9,8,53,86.028,242.42,1,M-H
+Monza,2026-09-06,43,Franco Colapinto,Alpine,7,9,53,84.933,245.54,1,M-H
+Monza,2026-09-06,22,Yuki Tsunoda,Racing Bulls,15,10,53,86.32,241.6,1,H-M
+Monza,2026-09-06,5,Gabriel Bortoleto,Audi,10,11,53,86.188,241.97,1,S-M
+Monza,2026-09-06,27,Nico Hülkenberg,Audi,12,12,53,84.364,247.2,2,M-H-M
+Monza,2026-09-06,55,Carlos Sainz Jr.,Williams,13,13,53,85.683,243.39,2,S-H-M
+Monza,2026-09-06,30,Liam Lawson,Racing Bulls,pit lane,14,53,85.578,243.69,2,M-H-M
+Monza,2026-09-06,87,Oliver Bearman,Haas,11,15,53,86.356,241.5,1,S-H
+Monza,2026-09-06,31,Esteban Ocon,Haas,14,16,52,85.711,243.32,2,S-H-M
+Monza,2026-09-06,23,Alexander Albon,Williams,20,17,52,85.341,244.37,2,M-H-S
+Monza,2026-09-06,11,Sergio Pérez,Cadillac,17,18,52,86.914,239.95,2,S-S-M
+Monza,2026-09-06,77,Valtteri Bottas,Cadillac,16,19,51,87.325,238.82,2,S-M-S
+Monza,2026-09-06,18,Lance Stroll,Aston Martin,18,ritirato (Hydraulics),26,88.415,235.87,1,S-H
+Monza,2026-09-06,14,Fernando Alonso,Aston Martin,pit lane,ritirato (Mechanical),23,87.961,237.09,1,H-S
+Monza,2026-09-06,16,Charles Leclerc,Ferrari,3,ritirato (Accident),1,,,0,S
+Abu Dhabi,2026-12-06,3,Max Verstappen,Red Bull,4,1,58,87.335,217.69,2,S-M-S
+Abu Dhabi,2026-12-06,81,Oscar Piastri,McLaren,5,2,58,88.07,215.87,1,S-M
+Abu Dhabi,2026-12-06,12,Kimi Antonelli,Mercedes,2,3,58,88.226,215.49,2,S-M-S
+Abu Dhabi,2026-12-06,63,George Russell,Mercedes,3,4,58,87.85,216.41,2,S-M-S
+Abu Dhabi,2026-12-06,1,Lando Norris,McLaren,7,5,58,87.949,216.17,1,S-M
+Abu Dhabi,2026-12-06,44,Lewis Hamilton,Ferrari,6,6,58,87.508,217.26,2,S-M-S
+Abu Dhabi,2026-12-06,16,Charles Leclerc,Ferrari,8,7,58,87.97,216.11,2,S-M-S
+Abu Dhabi,2026-12-06,6,Isack Hadjar,Red Bull,1,8,58,88.109,215.77,2,S-M-S
+Abu Dhabi,2026-12-06,10,Pierre Gasly,Alpine,11,9,58,90.027,211.18,1,S-M
+Abu Dhabi,2026-12-06,87,Oliver Bearman,Haas,14,10,58,88.953,213.73,2,S-M-S
+Abu Dhabi,2026-12-06,43,Franco Colapinto,Alpine,13,11,58,88.587,214.61,2,M-H-S
+Abu Dhabi,2026-12-06,27,Nico Hülkenberg,Audi,12,12,58,88.816,214.06,2,S-M-S
+Abu Dhabi,2026-12-06,30,Liam Lawson,Racing Bulls,10,13,58,89.659,212.04,1,S-M
+Abu Dhabi,2026-12-06,55,Carlos Sainz Jr.,Williams,15,14,57,89.357,212.76,2,S-M-S
+Abu Dhabi,2026-12-06,51,Rafael Câmara,Haas,18,15,57,88.799,214.1,2,S-M-S
+Abu Dhabi,2026-12-06,14,Fernando Alonso,Aston Martin,19,16,57,89.172,213.2,2,S-M-S
+Abu Dhabi,2026-12-06,23,Alexander Albon,Williams,17,17,57,88.532,214.74,2,M-S-S
+Abu Dhabi,2026-12-06,18,Lance Stroll,Aston Martin,20,18,57,89.479,212.47,2,S-M-S
+Abu Dhabi,2026-12-06,11,Sergio Pérez,Cadillac,22,19,56,90.157,210.87,2,M-S-S
+Abu Dhabi,2026-12-06,5,Gabriel Bortoleto,Audi,16,ritirato (Hydraulics),36,89.754,211.82,2,S-M-S
+Abu Dhabi,2026-12-06,77,Valtteri Bottas,Cadillac,21,ritirato (Hydraulics),23,91.568,207.62,0,M
+Abu Dhabi,2026-12-06,41,Arvid Lindblad,Racing Bulls,9,ritirato (Collision),0,,,0,S
